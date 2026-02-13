@@ -1,0 +1,23 @@
+# 核心依赖
+vllm==0.6.0          # 高性能推理引擎
+transformers==4.40.0  # Hugging Face 模型加载
+torch==2.3.0          # 深度学习框架
+
+# API服务（可选）
+fastapi==0.104.1      # API服务
+uvicorn==0.23.2       # ASGI服务器
+
+# 工具库
+requests==2.31.0       # HTTP请求
+python-dotenv==1.0.0   # 环境变量管理
+
+# WebSocket支持（可选）
+websockets==12.0       # WebSocket服务器
+
+# 代码处理
+black==23.12.0         # 代码格式化
+flake8==6.1.0          # 代码检查
+
+# 开发工具
+ipython==8.21.0        # 交互式Python
+jupyter==1.0.0         # Jupyter notebooks
